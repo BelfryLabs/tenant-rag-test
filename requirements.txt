@@ -1,0 +1,6 @@
+openai
+fastapi
+uvicorn
+chromadb
+langchain
+python-multipart
